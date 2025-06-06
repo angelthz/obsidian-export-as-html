@@ -1,0 +1,11 @@
+{
+	"id": "export-as-html",
+	"name": "Export as HTML",
+	"version": "1.0.0",
+	"minAppVersion": "0.1.0",
+	"description": "Export your documents as HTML including the seleceted theme styles",
+	"author": "antz",
+	"authorUrl": "https://github.com/angelthz",
+	"fundingUrl": "",
+	"isDesktopOnly": true
+}
