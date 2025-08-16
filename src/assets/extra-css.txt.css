@@ -1,0 +1,450 @@
+/* MARK: HEADER */
+
+.workspace-tab-header-container,
+.workspace-tab-header-container .view-header {
+    position: relative;
+    padding: 0;
+}
+
+
+/* MARK: SIDEBARS CONTAINER */
+
+/* Contenedores de los sidebars */
+.sidebar-container.left,
+.sidebar-container.right {
+    /* transition: margin 200ms; */
+    transition: margin var(--anim-duration-fast) var(--anim-motion-smooth);
+    width: 280px;
+    overflow: hidden;
+    margin: 0;
+}
+
+.sidebar-container.left.is-collapsed {
+    margin-left: -280px;
+    /* width: 0; */
+}
+
+.sidebar-container.right.is-collapsed {
+    margin-right: -280px;
+}
+
+/* resize handler */
+.sidebar-container.left .resize-handler,
+.sidebar-container.right .resize-handler {
+    height: 100% !important;
+    opacity: 1;
+}
+
+
+
+
+/* MARK: Settings */
+
+.setting-item-info.settings-header {
+    margin: 0 auto !important;
+}
+
+.workspace-tabs.mod-top.mod-top-left-space {
+    position: relative;
+}
+
+.sidebar-container.left .settings {
+    /* display: none; */
+    transform: translateX(-100%);
+    transition: transform 0.2s ease;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-primary);
+}
+
+label.vault-action {
+    cursor: pointer;
+}
+
+label.vault-action input[type="checkbox"] {
+    display: none;
+}
+
+
+input[type="checkbox"]:checked.settings-btn~svg:first-of-type {
+    display: none;
+}
+
+input[type="checkbox"]:not(:checked).settings-btn~svg:last-of-type {
+    display: none;
+}
+
+input[type="checkbox"]:checked.settings-btn~svg:last-of-type {
+    display: block;
+}
+
+.setting-item-control input[type="range"]::-moz-range-thumb {
+    cursor: pointer;
+}
+
+.setting-item-control input[type="range"]::-webkit-slider-thumb {
+    cursor: pointer;
+}
+
+
+
+.setting-item-control .reset-btn {
+    cursor: pointer;
+}
+
+.markdown-rendered p {
+    text-align: var(--general-text-align);
+}
+
+/* MARK: SIDEBAR HEADERS*/
+.chevron-container {
+    justify-content: center;
+}
+
+.chevron-label {
+    cursor: pointer;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.chevron-label input[type="checkbox"].chevron-input {
+    display: none;
+}
+
+.chevron-label input[type="checkbox"].chevron-input:not(:checked)~svg:last-of-type {
+    display: none;
+}
+
+.chevron-label input[type="checkbox"].chevron-input:checked~svg:first-of-type {
+    display: none;
+}
+
+.chevron-label input[type="checkbox"].chevron-input:checked~svg:last-of-type {
+    display: inline-block;
+}
+
+
+.sidebar-container.is-collapsed * {
+    /* transform: translateX(-100px); */
+    /* display: none; */
+    transition: all 2s ease;
+}
+
+/* .sidebar-container.is-collapsed {
+
+    transition: none;
+} */
+
+/* MARK: SIDEBARS BTNS */
+
+/* contenedor de los botones de los sidebars */
+.sidebar-toggle-button.left,
+.sidebar-toggle-button.right {
+    width: 40px;
+    height: 40px;
+}
+
+
+.sidebar-toggle-button.left div,
+.sidebar-toggle-button.right div {
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+}
+
+.sidebar-toggle-button.left div>svg>rect,
+.sidebar-toggle-button.right div>svg>rect {
+    transition: all 0.3s ease;
+}
+
+.sidebar-toggle-button.left,
+.sidebar-toggle-button.right {
+    background-color: transparent;
+    position: fixed;
+    top: 0;
+    padding: 0;
+    z-index: 2;
+}
+
+.sidebar-toggle-button.left {
+    left: 0;
+}
+
+.sidebar-toggle-button.right {
+    right: 0;
+}
+
+
+/* MARK: CALLOUTS */
+.callout {
+    overflow: hidden;
+}
+
+.callout.is-collapsible .callout-title {
+    cursor: pointer !important;
+}
+
+.callout.is-collapsible .callout-content {
+    overflow: hidden;
+    transition: max-height 0.2s ease;
+    max-height: 0;
+}
+
+.callout .callout-fold .svg-icon {
+    transition: transform 200ms ease-in-out;
+}
+
+.callout.is-collapsed .callout-fold .svg-icon {
+    transform: rotate(-90deg);
+}
+
+.callout:not(.is-collapsed) .callout-fold .svg-icon {
+    transform: rotate(0deg);
+}
+
+/*  MARK: TOCS */
+
+.tree-item-children {
+    transition: max-height 0.2s ease;
+    max-height: 100%;
+    overflow: visible;
+}
+
+a.tree-item-self {
+    text-decoration: none;
+}
+
+a .tree-item-icon.collapse-icon svg {
+    transition: transform 0.2s ease;
+}
+
+a .tree-item-icon.collapse-icon.rotate svg,
+div .tree-item-icon.collapse-icon.rotate svg {
+    transform: rotate(-90deg);
+}
+
+
+/* MARK: TASKS BTNS */
+
+.task-list-item input {
+    cursor: pointer;
+}
+
+.tasklist-done {
+    color: var(--checklist-done-color);
+    text-decoration: var(--checklist-done-decoration);
+}
+
+
+
+/* MARK: TABLES */
+.table-container {
+    max-width: 100%;
+    height: auto;
+    overflow-x: scroll;
+}
+
+/* MARK: MARKDOWN */
+.markdown-reading-view {
+    background-color: var(--background-primary);
+}
+
+.markdown-preview-view.markdown-rendered {
+    scroll-behavior: smooth;
+}
+
+
+
+/* MARK: GENERAL */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+svg {
+    pointer-events: none;
+}
+
+.no-transition * {
+    -webkit-transition: none !important;
+    -moz-transition: none !important;
+    -o-transition: none !important;
+    transition: none !important;
+}
+
+/* MARK: MEDIA QUERY */
+
+@media (hover:hover) {
+
+    .clickable-icon.has-active-menu,
+    .clickable-icon:active {
+        color: var(--icon-color);
+    }
+
+}
+
+/* MARK: RESPONSIVE */
+
+@media screen and (max-width: 1200px) {
+
+    /* contenedores de los sidebars */
+    .sidebar-container.left,
+    .sidebar-container.right {
+        position: fixed;
+        top: 0;
+        z-index: 1;
+        max-width: 300px;
+    }
+
+    .sidebar-container.left.is-collapsed {
+        margin-left: -300px;
+    }
+
+    .sidebar-container.right.is-collapsed {
+        margin-right: -300px;
+    }
+
+    .sidebar-container.left {
+        left: 0;
+    }
+
+    .sidebar-container.right {
+        right: 0;
+    }
+
+    /* .sidebar-toggle-button {
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .sidebar-toggle-button:hover {
+        opacity: 1;
+    } */
+
+    .sidebar-toggle-button {}
+
+    /* sidebar buttons */
+    .sidebar-toggle-button.left {
+        left: 0;
+
+    }
+
+    .sidebar-toggle-button.right {
+        right: 0;
+
+    }
+
+    /* markdown preview */
+    .markdown-preview-view {
+        padding-right: 8px;
+        padding-left: 18px;
+    }
+
+
+    .setting-item-control .reset-btn,
+    .setting-item-control .read-area-control {
+        opacity: 0.5;
+        pointer-events: none;
+    }
+
+}
+
+@media (display-mode: fullscreen) {
+
+    /* contenedores de los sidebars */
+    .sidebar-container.left,
+    .sidebar-container.right {
+        position: fixed;
+        top: 0;
+        z-index: 1;
+        max-width: 300px;
+    }
+
+    .sidebar-container.left {
+        left: 0;
+    }
+
+    .sidebar-container.right {
+        right: 0;
+    }
+}
+
+
+.content-toc>ul,
+.files-toc>ul {
+    margin: 0;
+    padding: 0;
+}
+
+.content-toc ul,
+.content-toc li,
+.files-toc ul,
+.files-toc li {
+    list-style-type: none;
+}
+
+
+.zen-hide {
+    position: fixed;
+    top: 0;
+    transition: transform 0.2s ease !important;
+}
+
+.zen-hide.left {
+    transform: translateX(-100%);
+    left: 0;
+}
+
+.zen-hide.right {
+    transform: translateX(100%);
+    right: 0;
+}
+
+.table-of-content {
+    flex-grow: 1;
+    overflow-y: scroll;
+    padding: var(--size-4-3) var(--size-4-3) var(--size-4-8);
+    padding-bottom: max(var(--safe-area-inset-bottom), var(--size-4-8));
+    /* overflow: auto; */
+}
+
+/* ---------------- */
+.main-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+
+.left {
+    width: 280px;
+    height: 100%;
+    /* background-color: lightskyblue; */
+}
+
+.middle {
+    /* background-color: lightgrey; */
+    flex-shrink: 1;
+    width: 100%;
+}
+
+.right {
+    width: 280px;
+    height: 100%;
+    /* background-color: lightcyan; */
+}
+
+.workspace-split.mod-left-split,
+.workspace-split.mod-right-split {
+    /* display: block; */
+    /* flex: auto; */
+    flex-direction: column;
+}
+
+.workspace-split.mod-left-split>.workspace-leaf-resize-handle,
+.workspace-split.mod-right-split>.workspace-leaf-resize-handle {
+    height: 100%;
+}

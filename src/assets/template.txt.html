@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon"
+        href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAAAgVBMVEVHcEyff/+adPiZdPiZdPiZdfiXd/eZdPiUdPSYdPeZc/ebc/mYdPiYdPiZc/iZc/eZdPefb/+adPmXc/eXdPeZdfeZdfibc/eadPeZdfiYdPWYc/afb/eZc/eYdfeadPeZcviZdfWZdPeadPmYc/aXc/eXb/ecdfibdfmZdfiXd/creNEqAAAAK3RSTlMAEH+//88g3zDvgF/vcJ+PrxAwQGCPn0BgUHCQIM/PkFBQoK+wgCBQj29AobxPoQAAA1RJREFUeAG1mQeT4yAMheVFgeCUc2zHyfZe////26qZyyGLzZvD37S7Lbx9SEKCEER14phnnqbCB/5iVtE0zCP/UNMkLJiF5SQWTvgvq4nX5zUV5w9PKlA1rAQ2norhZywcxKCdVQXTP6Ejop63k60f6JOBeVWqvFIG+uRLti1TXgpPRDv+JPhi6a8MDPyFK7++GPD8w7ZkeQnux4CwKlheQvdPZi3bYuUluGTrQlUg/VMDFBLFYuvLcj0fclJyfd4fGhBOCWfgcYI2wLz0BJMzsFHfxAPdIgakuCF2PM5guUPDcMbj+HEDeK6eZ3LU8RhgFJwdYs+jXBDEJbZDuACPcpUxd1EiS6/pk2geUQA3PMqtkcC4QG2H4IxNcYA7HmNJn9ybZwiAsYqz8wttnZvRZR4kv4wE+H+FtV1m+MC9CayocwJXeEvDBJaE4iMgAJay8/RJBwhghbCTofYRCDKURgNLk3VagFgBtxwvvVGF4crol2jLGf5W5o19VGhWgIEvWr1Jld1MgT1aHc46Puq7n0kHjlxbdXCvdBrhFvp//6KNmqPDf1oImUF6qYKAW9hlJ+lOFTjcdZyaafu0WgMbiMUsXp8+FJMFarbZQtcCKa06nd4jg3HWBvSC0V338yf64ak7awyVGWRA8uLePXak6O4Y36QAWfaPAdykHj3lvXaRvU6FXKu9eD57Wbsvmpd9S0IXOKVBDIjjar9OFgqDFxPN8ZvkrE7oeQwnEo+cUEMXP5cZ2cXF45EHxoBPvKFVNzr7Gcxn5p3zX/qkAw2oeeeMTVbpoBnAex/v832SF8n80ZIBG9Rm/A9XXP3+qBAzAi3bSFCdirBVBcCtQHAHm7THLn52pelA1/ljQjIBj4E8SEnb8MCVAxBgJxYeiXCFW/tinoxQMZAAKXRGoWkL5x5/ytcTb8ZCRQKkEHQK40NdTuHBKsKEFlYQ9r8VMvzx4zz/wmIR6Gj6/COXwUCIQjLaMYMxABS8/BfaIUBhOHaHrgljpT8PytMRyGP6gVaeJWGIQswaUOWIKzyKAaDMEB4DiQEgBBCVTDNAFeC8MiMxxnnr+7peN+4ygoc1TjW/qV0EL+A4874J+EGHipy5qEe7wnTXlyy4iqbB903k6DrK8gEsMFeCpiVuYwAAAABJRU5ErkJggg=="
+        type="image/x-icon">
+</head>
+<!-- htmlmin:ignore -->
+
+<body class="styled-scrollbars app-container"
+    style="--zoom-factor: 1; --font-interface-override: 'Quicksand SemiBold', 'MV Boli'; --font-text-override: 'Quicksand SemiBold', 'Arial Black', 'Cascadia Code', 'Quicksand Medium', 'Inter Regular', 'Inter Medium', 'Inter SemiBold', Inter; --font-print-override: 'Quicksand SemiBold', 'Arial Black', 'Cascadia Code', 'Quicksand Medium', 'Inter Regular', 'Inter Medium', 'Inter SemiBold', Inter; --font-text-size: 17px; --general-text-align:justify; --indent-size: 4;">
+    <div class="main-container">
+        <aside class="sidebar-container left workspace-split mod-left-split">
+            <hr class="workspace-leaf-resize-handle resize-handler">
+            <div class="nav-header">
+                <div class="nav-buttons-container chevron-container">
+                    <label class="clickable-icon nav-action-button chevron-label" aria-label="Collapse all">
+                        <span class="tree-item-inner">Folder Content</span>
+                        <input type="checkbox" title="left-chevron" class="chevron-input files-chevron">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="svg-icon lucide-chevrons-down-up">
+                            <path d="m7 20 5-5 5 5"></path>
+                            <path d="m7 4 5 5 5-5"></path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="svg-icon lucide-chevrons-down-up">
+                            <path d="m7 9 5 -5 5 5"></path>
+                            <path d="m7 15 5 5 5 -5"></path>
+                        </svg>
+                    </label>
+                </div>
+            </div>
+            <div class="files-toc table-of-content">
+
+            </div>
+            <div class="vertical-tab-content-container settings" style="height: 94.5%;">
+                <div class="vertical-tab-content" style="padding: 1rem; background-color: transparent;">
+                    <div class="setting-item setting-item-heading">
+                        <div class="setting-item-info settings-header">
+                            <div class="setting-item-name">Vault Settings</div>
+                            <div class="setting-item-description"></div>
+                        </div>
+                        <div class="setting-item-control"></div>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-item-info">
+                            <div class="setting-item-name">Theme</div>
+                            <div class="setting-item-description">Change between Light and
+                                Dark Mode
+                            </div>
+                        </div>
+                        <div class="setting-item-control">
+                            <select class="dropdown theme-control">
+                                <option value="theme-light" selected="">Light</option>
+                                <option value="theme-dark">Dark</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-item-info">
+                            <div class="setting-item-name">Text Font Size</div>
+                            <div class="setting-item-description">Adjust the font size of
+                                reading area.
+                            </div>
+                        </div>
+                        <div class="setting-item-control">
+                            <div class="clickable-icon extra-setting-button reset-btn reset-font-size"
+                                aria-label="restore-default">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="svg-icon lucide lucide-rotate-cw-icon lucide-rotate-cw">
+                                    <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+                                    <path d="M21 3v5h-5"></path>
+                                </svg>
+                            </div>
+                            <input type="range" class="slider font-size-control" min="15" max="30" value="17" step="1">
+                            <div class="clickable-icon font-size-value" aria-label="restore-default">
+                                <span>17</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-item-info">
+                            <div class="setting-item-name">Text Alignment</div>
+                            <div class="setting-item-description">Change the alignment of
+                                the text from reading area.
+                            </div>
+                        </div>
+                        <div class="setting-item-control">
+                            <select class="dropdown text-align-control">
+                                <option value="left">Left</option>
+                                <option value="center">Center</option>
+                                <option value="right">Right</option>
+                                <option value="justify" selected="">Justify</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-item-info">
+                            <div class="setting-item-name">Reading Area</div>
+                            <div class="setting-item-description">Adjust the width of
+                                reading area.
+                            </div>
+                        </div>
+                        <div class="setting-item-control">
+                            <div class="clickable-icon extra-setting-button reset-btn reset-read-area"
+                                aria-label="restore-default">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="svg-icon lucide lucide-rotate-cw-icon lucide-rotate-cw">
+                                    <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+                                    <path d="M21 3v5h-5"></path>
+                                </svg>
+                            </div>
+                            <input class="slider read-area-control" type="range" class="slider" min="540" max="940"
+                                value="700" step="10">
+                            <div class="clickable-icon read-area-value" aria-label="restore-default">
+                                <span>700px</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="workspace-sidedock-vault-profile">
+                <div class="workspace-drawer-vault-switcher">
+                    <span class="workspace-drawer-vault-name vault-name">Development</span>
+                </div>
+                <label class="workspace-drawer-vault-actions vault-action settings-label clickable-icon">
+                    <input type="checkbox" class="settings-btn">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="svg-icon lucide-settings">
+                        <path
+                            d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z">
+                        </path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="svg-icon lucide lucide-circle-x-icon lucide-circle-x">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="m15 9-6 6"></path>
+                        <path d="m9 9 6 6"></path>
+                    </svg>
+
+                </label>
+                <label class="workspace-drawer-vault-actions vault-action zen-label clickable-icon">
+                    <input type="checkbox" class="zen-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="svg-icon lucide">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                        <path d="M2 9a10 10 0 1 0 20 0"></path>
+                        <path d="M12 19a10 10 0 0 1 10 -10"></path>
+                        <path d="M2 9a10 10 0 0 1 10 10"></path>
+                        <path d="M12 4a9.7 9.7 0 0 1 2.99 7.5"></path>
+                        <path d="M9.01 11.5a9.7 9.7 0 0 1 2.99 -7.5"></path>
+                    </svg>
+                    <!-- <svg class="svg-icon lucide" fill="#000000" viewBox="0 0 256 256" id="Flat" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M253.32227,119.28906a19.78829,19.78829,0,0,0-12.315-9.35058,82.35031,82.35031,0,0,0-23.65478-2.353,88.67788,88.67788,0,0,0-3.40479-37.68506,19.956,19.956,0,0,0-23.18017-13.38281,85.34118,85.34118,0,0,0-23.69629,9.04931,97.67861,97.67861,0,0,0-27.08008-31.96826,19.91926,19.91926,0,0,0-23.98242.001A97.66711,97.66711,0,0,0,88.92871,65.56689a85.3566,85.3566,0,0,0-23.69336-9.04931A19.95461,19.95461,0,0,0,42.05176,69.90039a88.68024,88.68024,0,0,0-3.4043,37.68506,82.39112,82.39112,0,0,0-23.65527,2.353A19.95839,19.95839,0,0,0,.7373,134.62891c3.70264,13.24023,14.99122,38.38281,48.99024,58.01269C83.20312,211.96777,112.26465,212,127.91992,212c.02295,0,.04541.00293.06836.00293L128,212.00244l.01172.00049c.023,0,.04541-.00293.06836-.00293,15.65478,0,44.7168-.03223,78.19238-19.3584,33.999-19.62988,45.2876-44.77246,48.99024-58.01172A19.79061,19.79061,0,0,0,253.32227,119.28906ZM192.15039,80.89355c2.08936,8.30323,3.32568,21.084-1.3584,37.00977-.09912.29688-.189.59668-.26465.90137a100.52915,100.52915,0,0,1-9.207,20.84179c-1.24414,2.15577-2.55761,4.23487-3.916,6.25391A126.12764,126.12764,0,0,0,180,120a122.4842,122.4842,0,0,0-4.03955-31.82568A64.21211,64.21211,0,0,1,192.15039,80.89355ZM128,54.69336C137.97656,62.94922,156,82.99609,156,120c0,37.42969-18.30469,57.40723-28,65.3623-9.69531-7.95507-28-27.93261-28-65.3623C100,82.99316,118.02441,62.94727,128,54.69336ZM63.84961,80.89355a64.21735,64.21735,0,0,1,16.18994,7.28077A122.4842,122.4842,0,0,0,76,120a126.12764,126.12764,0,0,0,2.5957,25.90039c-1.3584-2.019-2.67187-4.09814-3.916-6.25391a100.51226,100.51226,0,0,1-9.207-20.84326c-.07569-.30322-.165-.60156-.26416-.897C60.52393,101.97852,61.76025,89.19678,63.84961,80.89355ZM25.19971,132.292a63.91376,63.91376,0,0,1,19.48193-.0957,128.53727,128.53727,0,0,0,9.21289,19.45019,139.43272,139.43272,0,0,0,19.79883,26.28711,124.14157,124.14157,0,0,1-11.96582-6.07714C38.49854,158.44531,29.03955,142.57617,25.19971,132.292Zm169.07275,39.56446a124.16138,124.16138,0,0,1-11.91308,6.05371,139.11847,139.11847,0,0,0,19.74609-26.26368,128.52828,128.52828,0,0,0,9.21338-19.45117,63.85844,63.85844,0,0,1,19.48144.09668C226.96045,142.57617,217.50146,158.44531,194.27246,171.85645Z"></path> </g></svg> -->
+                </label>
+            </div>
+            <div class="sidebar-toggle-button left mod-left is-collapsed" aria-label="" data-tooltip-position="right">
+                <div class="clickable-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="svg-icon sidebar-toggle-button-icon">
+                        <rect x="1" y="2" width="22" height="20" rx="4"></rect>
+                        <rect x="4" y="5" width="12" height="14" rx="2" fill="currentColor"
+                            class="sidebar-toggle-icon-inner" style="width: 12px;"></rect>
+                    </svg>
+                </div>
+            </div>
+        </aside>
+
+        <main class="middle">
+            <div class="markdown-preview-view markdown-rendered is-readable-line-width">
+                <article class="markdown-content markdown-preview-sizer markdown-preview-section">
+
+                </article>
+            </div>
+        </main>
+
+        <aside class="sidebar-container right workspace-split mod-right-split">
+            <hr class="workspace-leaf-resize-handle resize-handler">
+            <div class="nav-header">
+                <div class="nav-buttons-container chevron-container">
+                    <label class="clickable-icon nav-action-button chevron-label" aria-label="Collapse all">
+                        <input type="checkbox" title="right-chevron" class="chevron-input content-chevron">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="svg-icon lucide-chevrons-down-up">
+                            <path d="m7 20 5-5 5 5"></path>
+                            <path d="m7 4 5 5 5-5"></path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="svg-icon lucide-chevrons-down-up">
+                            <path d="m7 9 5 -5 5 5"></path>
+                            <path d="m7 15 5 5 5 -5"></path>
+                        </svg>
+                        <span class="tree-item-inner">Table of Contents</span>
+                    </label>
+                </div>
+            </div>
+            <div class="content-toc table-of-content">
+
+            </div>
+            <div class="sidebar-toggle-button right mod-right is-collapsed" aria-label="" data-tooltip-position="left">
+                <div class="clickable-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="svg-icon sidebar-toggle-button-icon">
+                        <rect x="1" y="2" width="22" height="20" rx="4"></rect>
+                        <rect x="4" y="5" width="12" height="14" rx="2" fill="currentColor"
+                            class="sidebar-toggle-icon-inner" style="width: 12px;"></rect>
+                    </svg>
+                </div>
+            </div>
+        </aside>
+    </div>
+</body>
+<!-- htmlmin:ignore -->
+
+</html>
